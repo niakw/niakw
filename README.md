@@ -41,10 +41,6 @@ Today, I focus on **AI-assisted engineering, systems reliability, compatibility 
 
 **[NiakVIO](https://github.com/niakw/NiakVIO)** — a provider platform built around verifiable compatibility, structured diagnosis, repair workflows and native-device checks. [Project overview](https://projects.eittyweb.fr/en/niakvio/).
 
-<a href="https://github.com/niakw/TizenTubeCobalt"><img src="assets/tizentube-cobalt-card.svg" alt="TizenTube Cobalt — smart TV and cross-platform video playback" width="100%" /></a>
-
-**[TizenTube Cobalt](https://github.com/niakw/TizenTubeCobalt)** — a community-driven media playback fork, with work on smart TV stability, viewing experience and platform adaptation. **Under active development.**
-
 <a href="https://github.com/niakw/NiakGPT"><img src="assets/niakgpt-card.svg" alt="NiakGPT — local-first productivity workspace" width="100%" /></a>
 
 **[NiakGPT](https://github.com/niakw/NiakGPT)** — a local-first workspace exploring better continuity, navigation and ergonomics for complex, long-running ChatGPT projects. [Project overview](https://projects.eittyweb.fr/en/niakgpt/).
